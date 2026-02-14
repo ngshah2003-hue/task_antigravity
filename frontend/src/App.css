@@ -1,0 +1,10 @@
+.cursor-pointer {
+  cursor: pointer;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f8fa;
+}
+
+/* Add any additional global styles here */

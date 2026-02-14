@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Morning",
+        "startTime": 8,
+        "endTime": 12
+    },
+    {
+        "name": "Afternoon",
+        "startTime": 12,
+        "endTime": 4
+    },
+    {
+        "name": "Evening",
+        "startTime": 4,
+        "endTime": 8
+    }
+]

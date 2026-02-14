@@ -1,0 +1,24 @@
+{
+  "basePricingByDistance": [
+    { "distanceBand": "0–50km", "price": 20 },
+    { "distanceBand": "51–100km", "price": 35 },
+    { "distanceBand": "101–200km", "price": 55 },
+    { "distanceBand": "201–300km", "price": 85 },
+    { "distanceBand": "301–400km", "price": 100 },
+    { "distanceBand": "401–500km", "price": 120 },
+    { "distanceBand": "500km+", "price": 120, "perKmRate": 0.40 }
+  ],
+  "weightBasedSurcharges": [
+    { "category": "Light", "weightRange": "<50kg", "surCharge": 0 },
+    { "category": "Medium", "weightRange": "51–150kg", "surCharge": 5 },
+    { "category": "Heavy", "weightRange": "151–500kg", "surCharge": 10 },
+    { "category": "Supersized", "weightRange": "500kg+", "surCharge": 20 }
+  ],
+  "volumeAdjustments": [
+    { "volumeTiers": "Small", "range": "<0.5m³", "suggestedMultiplier": 1.0 },
+    { "volumeTiers": "Medium", "range": "0.5–1.5m³", "suggestedMultiplier": 1.10 },
+    { "volumeTiers": "Large", "range": "1.5–3m³", "suggestedMultiplier": 1.25 },
+    { "volumeTiers": "Oversize", "range": ">3m³", "suggestedMultiplier": 1.50 }
+  ],
+  "hitchCommission":20
+}

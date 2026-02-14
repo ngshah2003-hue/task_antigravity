@@ -1,0 +1,14 @@
+[
+    {
+        "type": "resource",
+        "name": "Prenatal"
+    },
+    {
+        "type": "resource",
+        "name": "Postpartum"
+    },
+    {
+        "type": "resource",
+        "name": "Pregnancy Loss"
+    }
+]
